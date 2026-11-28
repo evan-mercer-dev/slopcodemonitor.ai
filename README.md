@@ -1,26 +1,28 @@
-<h1 align="center">AI Slop Code Risk Monitor</h1>
+# AI Slop Code Risk Monitor — Public Tracker & Benchmark Index
 
-<p align="center">
-  <strong>Empirical code maintainability, supply-chain, and PR review-friction signals across 7,100+ GitHub repositories</strong><br>
-  <a href="https://slopcodemonitor.ai"><strong>Live Dashboard: slopcodemonitor.ai</strong></a>
-</p>
+[![Live Observatory](https://slopcodemonitor.ai/badges/kubernetes/kubernetes.svg)](https://slopcodemonitor.ai/)
 
----
+Public issue tracker, repository scan suggestion queue, and canonical deep-link directory for [**slopcodemonitor.ai**](https://slopcodemonitor.ai/) — an empirical static-analysis observatory scanning **7,135 open-source GitHub repositories** (~**3.8B lines of code**) for cognitive ownership, dependency/supply-chain review signals, and PR review velocity.
 
-## Overview
+## Quick Links & Interactive Tools
 
-AI-assisted code generation is not inherently a software defect. The engineering challenge for CTOs, CISOs, and Staff Reviewers is maintaining **cognitive ownership**, verifying **unfamiliar dependencies**, controlling **unnecessary abstraction**, and sustaining **pull-request review velocity** at scale.
+- **Live Observatory**: [**https://slopcodemonitor.ai/**](https://slopcodemonitor.ai/)
+- **Interactive 7,135-Repo Search App**: [**Hugging Face Space Explorer**](https://huggingface.co/spaces/Evan-Mercer-Dev/slopcodemonitor-explorer)
+- **Top 200 Monitored Repositories Directory**: [**TOP_200_REPOSITORIES.md**](./TOP_200_REPOSITORIES.md) *(direct AST report links & live README badges)*
+- **All 121 Language Cohort Benchmarks**: [**LANGUAGE_BENCHMARKS.md**](./LANGUAGE_BENCHMARKS.md)
+- **Open Dataset (`CC-BY-4.0`)**: [**Evan-Mercer-Dev/slopcodemonitor-oss-benchmark**](https://huggingface.co/datasets/Evan-Mercer-Dev/slopcodemonitor-oss-benchmark)
+- **Suggest a Repository for Scanning**: [**Open a Repo Suggestion Issue**](https://github.com/evan-mercer-dev/slopcodemonitor.ai/issues/new/choose)
 
-**SlopCodeMonitor** scans open-source repositories across deterministic static heuristics and maps findings across four governance vectors:
+## Featured Language Benchmarks
 
-1. **Cognitive Ownership Risk** — deeply nested control flow, silent broad exception handling, and opaque state transitions.
-2. **Hallucinated Dependency & Supply-Chain Risk** — unverified package imports and supply-chain surface expansion.
-3. **Agent Over-Engineering Ratio** — redundant wrapper layers and boilerplate inflation.
-4. **PR Review Velocity Impact** — structural complexity metrics estimating human review effort.
+- [Python Open-Source Supply-Chain Review](https://slopcodemonitor.ai/benchmark-language-python.html)
+- [TypeScript Open-Source Supply-Chain Review](https://slopcodemonitor.ai/benchmark-language-typescript.html)
+- [Rust Open-Source Supply-Chain Review](https://slopcodemonitor.ai/benchmark-language-rust.html)
+- [Go Open-Source Supply-Chain Review](https://slopcodemonitor.ai/benchmark-language-go-6cc8519b91.html)
+- [JavaScript Open-Source Supply-Chain Review](https://slopcodemonitor.ai/benchmark-language-javascript-b27ad06d12.html)
+- [Java Open-Source Supply-Chain Review](https://slopcodemonitor.ai/benchmark-language-java-c1ba60ce13.html)
+- [Full 121-Language Supply-Chain Matrix](https://slopcodemonitor.ai/benchmark-supply-chain.html)
 
-> *Scores are heuristic signals intended to guide human engineering review, not proof of code authorship or security vulnerabilities.*
+## Methodology & Caveats
 
-## Suggest a Repository
-
-Want to see an open-source repository included in the next scan cycle?
-👉 [**Open a Repository Suggestion Issue**](https://github.com/evan-mercer-dev/slopcodemonitor.ai/issues/new?title=%5BRepo+Suggestion%5D+&labels=repo-suggestion&body=%23%23+Repository+Suggestion%0A%0A**Repository+URL**%3A+%0A%3E+Paste+the+full+GitHub+URL+here+%28e.g.+https%3A%2F%2Fgithub.com%2Fowner%2Frepo%29%0A%0A**Why+should+we+scan+this+repo%3F**%0A%0A-+%5B+%5D+Popular+%2F+widely+used+project%0A-+%5B+%5D+Suspected+AI-generated+code%0A-+%5B+%5D+Educational+%2F+research+interest%0A-+%5B+%5D+Other%0A%0A**Additional+context+%28optional%29**%3A%0A%0A%3E+Any+extra+details+about+why+this+repo+is+interesting+to+analyse.%0A)
+All indices are deterministic static heuristics designed to assist engineering leads, AppSec reviewers, and maintainers during code triage — they are **not** proof of AI authorship or confirmed vulnerabilities. Read the full methodology at [slopcodemonitor.ai/#risk-payload-methodology](https://slopcodemonitor.ai/#risk-payload-methodology).
