@@ -2,7 +2,12 @@
 
 [![Live Observatory](https://slopcodemonitor.ai/badges/kubernetes/kubernetes.svg)](https://slopcodemonitor.ai/)
 
-Public issue tracker, repository scan suggestion queue, and canonical deep-link directory for [**slopcodemonitor.ai**](https://slopcodemonitor.ai/) — an empirical static-analysis observatory scanning **7,420 open-source GitHub repositories** (~**3.9B lines of code**) for cognitive ownership, dependency/supply-chain review signals, and PR review velocity.
+Public issue tracker, repository scan suggestion queue, and canonical deep-link directory for [**slopcodemonitor.ai**](https://slopcodemonitor.ai/) — an empirical static-analysis observatory conceived and created by [**Marco Ramilli**](https://marcoramilli.com/) ([`@marcoramilli`](https://github.com/marcoramilli)), scanning **7,420 open-source GitHub repositories** (~**3.9B lines of code**) for cognitive ownership, dependency/supply-chain review signals, and PR review velocity.
+
+## Project Authorship & Governance
+
+- **Creator & Original Author**: [**Marco Ramilli**](https://marcoramilli.com/) ([GitHub `@marcoramilli`](https://github.com/marcoramilli))
+- **Maintainer (Public Tracker, Benchmark Datasets & CI Action)**: **Evan Mercer** ([GitHub `@evan-mercer-dev`](https://github.com/evan-mercer-dev))
 
 ## Quick Links & Interactive Tools
 
