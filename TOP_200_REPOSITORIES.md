@@ -1,8 +1,8 @@
 # Top 200 Monitored Open-Source Repositories — Static Review-Risk Index
 
-Direct index into [**SlopCodeMonitor**](https://slopcodemonitor.ai/) (`2026-12-12 06:36 UTC` snapshot across **7,420 repositories** and **~3.9B lines of code**), conceived and authored by [**Marco Ramilli**](https://marcoramilli.com/) ([`@marcoramilli`](https://github.com/marcoramilli)) and maintained by **Evan Mercer** ([`@evan-mercer-dev`](https://github.com/evan-mercer-dev)).
+Direct index into [**SlopCodeMonitor**](https://slopcodemonitor.ai/) (`2026-12-16 19:13 UTC` snapshot across **7,453 repositories** and **~3.9B lines of code**), conceived and authored by [**Marco Ramilli**](https://marcoramilli.com/) ([`@marcoramilli`](https://github.com/marcoramilli)) and maintained by **Evan Mercer** ([`@evan-mercer-dev`](https://github.com/evan-mercer-dev)).
 
-- **Interactive Search (All 7,420 Repos)**: [SlopCodeMonitor Hugging Face Explorer](https://huggingface.co/spaces/Evan-Mercer-Dev/slopcodemonitor-explorer)
+- **Interactive Search (All 7,453 Repos)**: [SlopCodeMonitor Hugging Face Explorer](https://huggingface.co/spaces/Evan-Mercer-Dev/slopcodemonitor-explorer)
 - **Open Dataset (`CC-BY-4.0` CSVs)**: [Evan-Mercer-Dev/slopcodemonitor-oss-benchmark](https://huggingface.co/datasets/Evan-Mercer-Dev/slopcodemonitor-oss-benchmark)
 - **Per-Language Supply-Chain Matrix**: [All 121 Language Benchmarks](./LANGUAGE_BENCHMARKS.md) · [Supply-Chain Overview](https://slopcodemonitor.ai/benchmark-supply-chain.html) · [Lowest-Signal Shortlist](https://slopcodemonitor.ai/benchmark-lowest-signals.html)
 
