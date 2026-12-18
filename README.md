@@ -2,7 +2,7 @@
 
 [![Live Observatory](https://slopcodemonitor.ai/badges/kubernetes/kubernetes.svg)](https://slopcodemonitor.ai/)
 
-Public issue tracker, repository scan suggestion queue, and canonical deep-link directory for [**slopcodemonitor.ai**](https://slopcodemonitor.ai/) — an empirical static-analysis observatory conceived and created by [**Marco Ramilli**](https://marcoramilli.com/) ([`@marcoramilli`](https://github.com/marcoramilli)), scanning **7,420 open-source GitHub repositories** (~**3.9B lines of code**) for cognitive ownership, dependency/supply-chain review signals, and PR review velocity.
+Public issue tracker, repository scan suggestion queue, and canonical deep-link directory for [**slopcodemonitor.ai**](https://slopcodemonitor.ai/) — an empirical static-analysis observatory conceived and created by [**Marco Ramilli**](https://marcoramilli.com/) ([`@marcoramilli`](https://github.com/marcoramilli)), scanning **7,453 open-source GitHub repositories** (~**3.9B lines of code**) for cognitive ownership, dependency/supply-chain review signals, and PR review velocity.
 
 ## Project Authorship & Governance
 
@@ -12,7 +12,7 @@ Public issue tracker, repository scan suggestion queue, and canonical deep-link 
 ## Quick Links & Interactive Tools
 
 - **Live Observatory**: [**https://slopcodemonitor.ai/**](https://slopcodemonitor.ai/)
-- **Interactive 7,420-Repo Search App**: [**Hugging Face Space Explorer**](https://huggingface.co/spaces/Evan-Mercer-Dev/slopcodemonitor-explorer)
+- **Interactive 7,453-Repo Search App**: [**Hugging Face Space Explorer**](https://huggingface.co/spaces/Evan-Mercer-Dev/slopcodemonitor-explorer)
 - **Top 200 Monitored Repositories Directory**: [**TOP_200_REPOSITORIES.md**](./TOP_200_REPOSITORIES.md) *(direct AST report links & live README badges)*
 - **All 121 Language Cohort Benchmarks**: [**LANGUAGE_BENCHMARKS.md**](./LANGUAGE_BENCHMARKS.md)
 - **Open Dataset (`CC-BY-4.0`)**: [**Evan-Mercer-Dev/slopcodemonitor-oss-benchmark**](https://huggingface.co/datasets/Evan-Mercer-Dev/slopcodemonitor-oss-benchmark)
